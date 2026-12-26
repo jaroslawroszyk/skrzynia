@@ -5,6 +5,7 @@ resolver = "3"
 [workspace.package]
 version = "0.1.0"
 edition = "2024"
+rust-version = "1.90"
 publish = false
 
 # The groups have priority -1 so that a single lint can set another level.

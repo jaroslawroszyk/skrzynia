@@ -3,6 +3,7 @@ name = "skrzynia-cli"
 description = "Command-line tool for .skrz archives"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 publish.workspace = true
 
 [[bin]]

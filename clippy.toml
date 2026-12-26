@@ -1,0 +1,4 @@
+# Tests may fail loudly; library and CLI code may not.
+allow-expect-in-tests = true
+allow-panic-in-tests = true
+allow-unwrap-in-tests = true
